@@ -1,0 +1,34 @@
+[
+    {   
+        "name":"Forget Password",
+        "channel":"email",
+        "flow":"forgetPassword",
+        "enabled":true,
+        "templateData":{
+            "subject":"Forget Password Request {{id}}",
+            "text":"{{$file:./templates/forgetPassword/body}}",
+            "html":"{{$file:./templates/forgetPassword/html}}"
+        },
+        "system":true
+    },
+    {   
+        "name":"Forget Password",
+        "channel":"sms",
+        "flow":"forgetPassword",
+        "enabled":true,
+        "templateData":{
+            "body":"You have new request for forget password request. Click {{link}} to change your password."
+        },
+        "system":true
+    },
+    {   
+        "name":"Forget Password",
+        "channel":"inAppNotification",
+        "flow":"forgetPassword",
+        "enabled":true,
+        "templateData":{
+            "body":"In App"
+        },
+        "system":true
+    }
+]

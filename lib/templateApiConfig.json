@@ -1,0 +1,21 @@
+{
+    "openToAll":true,
+    "templateConfiguration":{
+        "forgetPassword":{
+            "fields":[
+                {
+                    "value":"link",
+                    "description":"Link to send user for changing password.",
+                    "default":"-f internet.url",
+                    "isRequired":true
+                },
+                {
+                    "value":"id",
+                    "description":"Link to send user for changing password.",
+                    "default":"-f random.uuid",
+                    "isRequired":false
+                }
+            ]
+        }
+    }
+}
